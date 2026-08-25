@@ -44,10 +44,9 @@ devtinder/
 ├── src/ # Application source code
 │ ├── app.js # Main Express application entry point, defines routes and database connection
 │ └── models/ # Mongoose schemas for defining database models
-│ └── user.js # User schema definition
-├── README.md # Project documentation
-├── package-lock.json # Records exact dependency versions
-└── package.json # Project metadata, scripts, and dependencies
+├── README.md
+├── package-lock.json
+└── package.json
 ```
 
 
