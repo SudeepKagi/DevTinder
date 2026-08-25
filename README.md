@@ -29,11 +29,11 @@
 ## 🛠️ Tech Stack
 
 | Category | Technology | Purpose |
-| :--------------- | :--------- | :------------------------------------ |
+| :-------------- | :-------------- | :----------------------------------------- |
 | Language | JavaScript | Core programming language |
 | Runtime | Node.js | Server-side JavaScript execution |
 | Framework | Express | Fast, unopinionated, minimalist web framework |
-| Database | MongoDB | NoSQL database for flexible data storage |
+| Database | MongoDB (Mongoose) | NoSQL database for flexible data storage |
 | Package Manager | npm | Manages project dependencies and scripts |
 
 ---
@@ -50,6 +50,22 @@ devtinder/
 ├── package-lock.json # Records exact dependency versions
 └── package.json # Project metadata, scripts, and dependencies
 ```
+
+
+---
+
+## 🏛️ System Architecture
+
+```mermaid
+flowchart TD
+ devtinder["devtinder(Express)"]
+ subgraph Storage ["Databases & Storage"]
+ db_mongodb[("MongoDB")]
+ end
+ devtinder -.-> |"User"| db_mongodb
+ devtinder -.-> |"MongoDB"| db_mongodb
+```
+
 
 ---
 
@@ -89,7 +105,7 @@ To get this project up and running locally, follow these steps:
 To run this project, you will need to set up the following environment variable in a `.env` file at the root of your project:
 
 | Variable | Required | Description |
-| :------------ | :------- | :--------------------------------- |
+| :------------ | :------- | :--------------------------------------------- |
 | `MONGODB_URI` | Yes | The connection string for your MongoDB database. |
 
 ---
@@ -99,18 +115,18 @@ To run this project, you will need to set up the following environment variable 
 The following API endpoints are available:
 
 | Method | Endpoint | Auth | Description |
-| :----- | :------- | :--- | :---------------------------------------------- |
-| `POST` | `/signup`| None | Registers a new user (currently saves hardcoded user data). |
+| :----- | :-------- | :--- | :--------------------------------------------------------- |
+| `POST` | `/signup` | None | Registers a new user (currently saves hardcoded user data). |
 
 ---
 
 ## 🗄️ Database Models
 
-This project uses the following Mongoose models for data persistence:
+This project uses the following Mongoose model for data persistence:
 
 | Model | Key Fields | Description |
-| :---- | :---------------------------------------------- | :------------------------------ |
-| `User`| `firstName`, `lastName`, `emailId`, `password`, `age`, `gender` | Stores individual user profile information. |
+| :----- | :-------------------------------------------------- | :-------------------------------- |
+| `User` | `firstName`, `lastName`, `emailId`, `password`, `age`, `gender` | Stores individual user profile information. |
 
 ---
 
