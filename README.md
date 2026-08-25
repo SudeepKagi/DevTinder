@@ -1,8 +1,8 @@
 # 💖 DevTinder
 
-> DevTinder is a minimalist backend API built with Express.js and MongoDB, providing a foundational user registration endpoint. It's designed to serve as the core user management service for a social or dating application, though its current `/signup` route demonstrates basic user creation with hardcoded data.
+> DevTinder is a minimalist backend API for user management, built with Express.js and MongoDB, providing a foundational user registration endpoint. Its current `/signup` route demonstrates basic user creation by persisting hardcoded user data to the database.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ---
 
@@ -20,9 +20,9 @@
 
 ## ✨ Features
 
-* **User Registration Endpoint:** Provides an API route (`/signup`) for user creation, currently demonstrating basic data persistence.
-* **User Profile Storage:** Persists user data, including `firstName`, `lastName`, `emailId`, `age`, and `gender`, in a MongoDB database using Mongoose schemas.
-* **MongoDB Integration:** Seamlessly connects to a MongoDB instance for robust and scalable data management.
+* **User Registration Endpoint:** Provides an API route (`POST /signup`) for user creation, currently demonstrating data persistence with pre-defined, hardcoded user data.
+* **User Profile Storage:** Persists user data, including `firstName`, `lastName`, `emailId`, `password`, `age`, and `gender`, in a MongoDB database using Mongoose schemas.
+* **MongoDB Integration:** Seamlessly connects to a MongoDB instance for robust and flexible data management.
 
 ---
 
@@ -30,10 +30,10 @@
 
 | Category | Technology | Purpose |
 | :-------------- | :-------------- | :----------------------------------------- |
-| Language | JavaScript | Core programming language |
-| Runtime | Node.js | Server-side JavaScript execution |
-| Framework | Express | Fast, unopinionated, minimalist web framework |
-| Database | MongoDB (Mongoose) | NoSQL database for flexible data storage |
+| Language | JavaScript | Core programming language for server-side logic |
+| Runtime | Node.js | Server-side JavaScript execution environment |
+| Framework | Express | Fast, unopinionated web framework for API development |
+| Database | MongoDB (Mongoose) | NoSQL database for flexible data storage and object modeling |
 | Package Manager | npm | Manages project dependencies and scripts |
 
 ---
@@ -43,7 +43,7 @@
 ```
 devtinder/
 ├── src/ # Application source code
-│ ├── app.js # Main Express application entry point, handles routes and database connection
+│ ├── app.js # Main Express application entry point, defines routes and database connection
 │ └── models/ # Mongoose schemas for defining database models
 │ └── user.js # User schema definition
 ├── README.md # Project documentation
@@ -71,11 +71,11 @@ flowchart TD
 
 ## ⚙️ Installation & Setup
 
-To get this project up and running locally, follow these steps:
+To get DevTinder up and running locally, follow these steps:
 
 1. **Clone the Repository:**
  ```bash
- git clone https://github.com/your-username/devtinder.git
+ git clone https://github.com/your-username/devtinder.git # Placeholder: Replace with actual repo URL
  cd devtinder
  ```
 
@@ -90,7 +90,7 @@ To get this project up and running locally, follow these steps:
 4. **Run the Application:**
  You can start the application in development mode (with auto-restarts) or production mode:
  ```bash
- # For development (with nodemon)
+ # For development (with nodemon for auto-restarts)
  npm run dev
 
  # For production
@@ -112,11 +112,11 @@ To run this project, you will need to set up the following environment variable 
 
 ## 🌐 API Reference
 
-The following API endpoints are available:
+The following API endpoint is available:
 
 | Method | Endpoint | Auth | Description |
 | :----- | :-------- | :--- | :--------------------------------------------------------- |
-| `POST` | `/signup` | None | Registers a new user (currently saves hardcoded user data). |
+| `POST` | `/signup` | None | Registers a new user by saving hardcoded user data to the database. |
 
 ---
 
@@ -135,7 +135,7 @@ This project uses the following Mongoose model for data persistence:
 In the project directory, you can run:
 
 * **`npm start`**:
- Starts the Express server in production mode.
+ Starts the Express server in production mode by executing `node src/app.js`.
 
 * **`npm dev`**:
- Starts the Express server in development mode using `nodemon`, which automatically restarts the server when file changes are detected.
+ Starts the Express server in development mode using `nodemon` (`nodemon src/app.js`), which automatically restarts the server when file changes are detected.
