@@ -1,6 +1,6 @@
 # 💖 DevTinder
 
-> DevTinder is a minimalist backend API for user management, built with Express.js and MongoDB, providing a foundational user registration endpoint. Its current `/signup` route demonstrates basic user creation by persisting hardcoded user data to the database.
+> DevTinder is a foundational backend API built with Express.js and MongoDB, designed to demonstrate basic user registration and data persistence. It provides a `/signup` endpoint that currently saves predefined, hardcoded user profile information to a MongoDB database.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
@@ -19,17 +19,16 @@
 ---
 
 ## ✨ Features
-
-* **User Registration Endpoint:** Provides an API route (`POST /signup`) for user creation, currently demonstrating data persistence with pre-defined, hardcoded user data.
-* **User Profile Storage:** Persists user data, including `firstName`, `lastName`, `emailId`, `password`, `age`, and `gender`, in a MongoDB database using Mongoose schemas.
-* **MongoDB Integration:** Seamlessly connects to a MongoDB instance for robust and flexible data management.
+* **User Registration API:** Provides a `POST /signup` endpoint for user creation, currently demonstrating data persistence by saving predefined, hardcoded user data to the database.
+* **User Profile Management:** Stores essential user details including `firstName`, `lastName`, `emailId`, `password`, `age`, and `gender` using a Mongoose schema.
+* **Robust MongoDB Integration:** Seamlessly connects to a MongoDB instance for flexible NoSQL data storage and management.
 
 ---
 
 ## 🛠️ Tech Stack
 
 | Category | Technology | Purpose |
-| :-------------- | :-------------- | :----------------------------------------- |
+| :-------------- | :------------------- | :----------------------------------------------------- |
 | Language | JavaScript | Core programming language for server-side logic |
 | Runtime | Node.js | Server-side JavaScript execution environment |
 | Framework | Express | Fast, unopinionated web framework for API development |
@@ -75,7 +74,7 @@ To get DevTinder up and running locally, follow these steps:
 
 1. **Clone the Repository:**
  ```bash
- git clone https://github.com/your-username/devtinder.git # Placeholder: Replace with actual repo URL
+ git clone https://github.com/your-username/devtinder.git # Replace with the actual repository URL
  cd devtinder
  ```
 
@@ -115,8 +114,8 @@ To run this project, you will need to set up the following environment variable 
 The following API endpoint is available:
 
 | Method | Endpoint | Auth | Description |
-| :----- | :-------- | :--- | :--------------------------------------------------------- |
-| `POST` | `/signup` | None | Registers a new user by saving hardcoded user data to the database. |
+| :----- | :-------- | :--- | :------------------------------------------------------------------------ |
+| `POST` | `/signup` | None | Registers a new user by saving predefined, hardcoded user data to the database. |
 
 ---
 
@@ -125,7 +124,7 @@ The following API endpoint is available:
 This project uses the following Mongoose model for data persistence:
 
 | Model | Key Fields | Description |
-| :----- | :-------------------------------------------------- | :-------------------------------- |
+| :----- | :------------------------------------------------------ | :--------------------------------- |
 | `User` | `firstName`, `lastName`, `emailId`, `password`, `age`, `gender` | Stores individual user profile information. |
 
 ---
