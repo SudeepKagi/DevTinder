@@ -19,9 +19,9 @@
 ---
 
 ## ✨ Features
-* **User Registration API:** Provides a `POST /signup` endpoint for user creation, currently demonstrating data persistence by saving predefined, hardcoded user data to the database.
-* **User Profile Management:** Stores essential user details including `firstName`, `lastName`, `emailId`, `password`, `age`, and `gender` using a Mongoose schema.
-* **Robust MongoDB Integration:** Seamlessly connects to a MongoDB instance for flexible NoSQL data storage and management.
+* **Demonstrative User Registration API:** Provides a `POST /signup` endpoint that showcases basic data persistence by saving a predefined, hardcoded user profile to a MongoDB database.
+* **User Profile Data Management:** Defines a `User` Mongoose schema to structure essential user details including `firstName`, `lastName`, `emailId`, `password`, `age`, and `gender`.
+* **Robust MongoDB Integration:** Utilizes Mongoose for seamless connection and interaction with a MongoDB instance for flexible NoSQL data storage.
 
 ---
 
